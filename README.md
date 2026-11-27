@@ -5,7 +5,6 @@ Ever wanted to draw your imagination by just waiving your finger in air. In this
 We will be using the computer vision techniques of OpenCV to build this project. The preffered language is python due to its exhaustive libraries and easy to use syntax but understanding the basics it can be implemented in any OpenCV supported language.
 
 Here Hand landmarks detection and tracking is used in order to achieve the objective. <br><br>
-<b>The youtube video link with full explanation: </b> https://www.youtube.com/watch?v=T7sjrWc4QEc
 
 
 # Algorithm
@@ -18,5 +17,3 @@ Here Hand landmarks detection and tracking is used in order to achieve the objec
 6. Finally draw the points stored in array on the frames and canvas .
 
 Requirements: python3 , numpy , opencv, mediapipe installed on your system.
-
-<img src="https://raw.githubusercontent.com/infoaryan/Air-Canvas-with-ML/master/Screenshot%20from%202022-06-16%2019-57-44.png" width="950" height="400">
